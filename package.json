@@ -1,0 +1,29 @@
+{
+  "name": "visual",
+  "version": "1.0.0",
+  "description": "gestión de Bascula y Paciente con pruebas",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha test --reporter mochawesome"
+  },
+  "keywords": [],
+  "author": "Jaime Carrasco Tudela",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "ascii-table": "^0.0.9",
+    "chai": "^6.2.0",
+    "mocha": "^11.7.5"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "method-override": "^3.0.0",
+    "mochawesome": "^7.1.4",
+    "mysql2": "^3.15.3"
+  },
+  "directories": {
+    "test": "test"
+  }
+}
